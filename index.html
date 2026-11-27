@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Deal with Scammers</title>
+<meta name="description" content="Learn to spot scam messages, avoid common scams in Kenya, and know what to do if you get targeted.">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+  <div class="bar">
+    <a class="logo" href="#top">How to Deal with Scammers</a>
+    <nav aria-label="Main">
+      <a href="#types">Scams</a>
+      <a href="#steps">If targeted</a>
+      <a href="#rules">Rules</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#report">Report</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero with interactive SMS -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Scammers rely on you rushing. Slow down.</h1>
+        <p>Most scams, from M-Pesa “mistakes” to fake job offers, use the same few tricks. Learn them once and you can spot almost any scam.</p>
+        <a class="btn" href="#types">See common scams</a>
+        <a class="btn alt" href="#quiz">Test yourself</a>
+      </div>
+
+      <div class="phone" aria-label="Interactive example of a scam text message">
+        <small>Tap the suspicious parts of this message</small>
+        <div class="sms">
+          <span class="from">Message from 07XX XXX XXX</span>
+          Confirmed. Ksh 15,000 was
+          <button class="flag" data-why="Scammers claim to have sent money ‘by mistake’ so you will send your own real money back. Check your actual M-Pesa balance and statement first.">sent to you by mistake</button>.
+          Please return it
+          <button class="flag" data-why="Urgency is the scammer’s best tool. It stops you from thinking and checking.">immediately</button>
+          <button class="flag" data-why="Threats are used to scare you into acting. Real companies do not threaten you by random SMS.">or your account will be blocked</button>.
+          Verify here:
+          <button class="flag" data-why="Short or strange links can lead to fake pages that steal your PIN and passwords. Never tap links in unexpected messages.">bit.ly/mp-verify</button>
+        </div>
+        <p class="score" id="score" aria-live="polite">0 of 4 red flags found</p>
+        <div class="why" id="why">Tap a dashed word to see why it is a red flag.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of scams with filter -->
+  <section id="types">
+    <div class="wrap">
+      <h2>Common scams to watch for</h2>
+      <p class="lead">Pick a category to filter. The details change, but the pattern is always the same: pressure, a story, and a request for money or secrets.</p>
+
+      <div class="tabs" role="group" aria-label="Filter scams">
+        <button class="tab" aria-pressed="true" data-filter="all">All</button>
+        <button class="tab" aria-pressed="false" data-filter="money">Mobile money</button>
+        <button class="tab" aria-pressed="false" data-filter="online">Online</button>
+        <button class="tab" aria-pressed="false" data-filter="people">Phone and people</button>
+      </div>
+
+      <div class="grid" id="cards">
+        <article class="card" data-cat="money">
+          <h3>Wrong M-Pesa transaction</h3>
+          <p>Someone says they sent you money by mistake and begs you to return it. Often the “confirmation” SMS is fake.</p>
+          <p class="tip">Check your own M-Pesa statement. Do not trust the SMS alone.</p>
+        </article>
+        <article class="card" data-cat="money">
+          <h3>Fake loan apps</h3>
+          <p>Apps promise instant loans but first ask for an “approval fee” or access to your contacts, then harass you.</p>
+          <p class="tip">Only use lenders registered with the Central Bank of Kenya.</p>
+        </article>
+        <article class="card" data-cat="online">
+          <h3>Fake job and visa offers</h3>
+          <p>You are offered a job abroad or a quick online job, but must first pay for processing, training, or a visa.</p>
+          <p class="tip">Real employers do not charge you to hire you.</p>
+        </article>
+        <article class="card" data-cat="online">
+          <h3>Fake investments</h3>
+          <p>Promises of double your money in days, pushed through social media and “successful” testimonials.</p>
+          <p class="tip">If it guarantees high returns with no risk, it is a scam.</p>
+        </article>
+        <article class="card" data-cat="online">
+          <h3>Phishing links</h3>
+          <p>Messages or emails that copy a bank, Safaricom, or KRA and send you to a fake website to steal your login.</p>
+          <p class="tip">Type the official address yourself instead of tapping the link.</p>
+        </article>
+        <article class="card" data-cat="people">
+          <h3>“Call from Safaricom or your bank”</h3>
+          <p>A caller says there is a problem with your account and asks for your PIN, OTP, or to “reverse” a transaction.</p>
+          <p class="tip">No genuine company ever asks for your PIN or OTP. Hang up.</p>
+        </article>
+        <article class="card" data-cat="people">
+          <h3>Prize and promo scams</h3>
+          <p>“You have won!” but you must pay a small fee or buy airtime to claim the prize.</p>
+          <p class="tip">You cannot win a contest you never entered.</p>
+        </article>
+        <article class="card" data-cat="people">
+          <h3>Fake emergencies</h3>
+          <p>A caller pretends to be a relative, pastor, or officer and urgently needs money sent to a number.</p>
+          <p class="tip">Hang up and call the person on their known number.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps">
+    <div class="wrap">
+      <h2>If a scammer contacts you</h2>
+      <p class="lead">Follow these steps in order. If you already sent money, skip to step 4 right away.</p>
+      <ol class="steps">
+        <li><strong>Stop and do not reply</strong>Do not click links, call back, or send any money or codes.</li>
+        <li><strong>Check it another way</strong>Call the real company on a number from their official website or your card, not the number in the message.</li>
+        <li><strong>Keep the evidence</strong>Take screenshots of messages, numbers, and any transaction messages.</li>
+        <li><strong>Act fast if money was sent</strong>Call your mobile money provider or bank straight away and ask for help to stop or trace the transaction. Change your PIN and passwords.</li>
+        <li><strong>Report and warn others</strong>Report to your provider and the police, and tell family and friends so they do not fall for it.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Golden rules -->
+  <section id="rules" class="band">
+    <div class="wrap">
+      <h2>Rules that protect you</h2>
+      <p class="lead">Memorise these and most scams fail.</p>
+      <div class="rules">
+        <div class="rule"><b>Never share</b> your PIN, OTP, or password with anyone, even “staff”.</div>
+        <div class="rule"><b>Never pay</b> to receive a job, loan, prize, or inheritance.</div>
+        <div class="rule"><b>Never rush.</b> Urgency is a trick. Take time to verify.</div>
+        <div class="rule"><b>Never trust</b> unknown links or numbers, even if the message looks official.</div>
+        <div class="rule"><b>Always verify</b> through official channels you find yourself.</div>
+        <div class="rule"><b>Always talk</b> to someone you trust before sending money.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiz -->
+  <section id="quiz">
+    <div class="wrap">
+      <h2>Quick quiz</h2>
+      <p class="lead">Four questions. See how well you can spot a scam.</p>
+      <div class="quiz" id="quizBox" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- Report -->
+  <section id="report">
+    <div class="wrap">
+      <h2>Where to report scams in Kenya</h2>
+      <p class="lead">Numbers and procedures can change, so confirm on the official website of each organisation.</p>
+      <div class="report">
+        <div><b>Your mobile network</b>Safaricom customers can forward scam SMS to 333. Other networks have their own reporting lines.</div>
+        <div><b>Your bank or SACCO</b>Call the number on the back of your card or on the official website immediately if money was sent.</div>
+        <div><b>The police (DCI)</b>Report fraud and cybercrime at the nearest police station or through the DCI.</div>
+        <div><b>Someone you trust</b>Tell a family member, teacher, or church leader. Scammers depend on you staying quiet.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Class project: How to Deal with Scammers. For education only.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
